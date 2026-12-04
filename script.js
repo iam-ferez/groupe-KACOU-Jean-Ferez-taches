@@ -8,6 +8,7 @@ function mettreAJourCompteur() {
   compteur.textContent = n + " tâche(s) restante(s)";
 }
  
+
 function ajouterTache() {
   const texte = champ.value.trim();
   if (texte === "") return;
